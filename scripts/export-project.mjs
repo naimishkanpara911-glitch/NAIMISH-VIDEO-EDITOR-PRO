@@ -21,7 +21,7 @@ async function addFile(relative, optional = false) {
   }
 }
 for (const dir of ["portfolio", "src", "public", "scripts", "upstream", "licenses"]) await addDirectory(dir);
-for (const file of ["index.html", "package.json", "package-lock.json", "vite.config.mjs", "README.md", ".gitignore"]) await addFile(file, file === ".gitignore" || file === "package-lock.json");
+for (const file of ["index.html", "package.json", "package-lock.json", "vite.config.mjs", "server.ts", "README.md", ".gitignore"]) await addFile(file, file === ".gitignore" || file === "package-lock.json" || file === "server.ts");
 const output = join(root, "dist/downloads");
 await mkdir(output, { recursive: true });
 await writeFile(join(output, "Naimish_Kanpata_Portfolio.zip"), zipSync(files));

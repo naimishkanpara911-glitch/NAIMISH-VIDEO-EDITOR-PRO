@@ -10,6 +10,7 @@
   <a class="brand" href="#top" data-cursor><img src="/mark.svg" width="32" height="32" alt=""><span>Naimish Kanpara</span></a>
   <nav class="nav-links" id="navlinks" aria-label="Main navigation">
     <a class="nav-link" href="#gate" data-cursor><span>Profile</span><span class="alt" aria-hidden="true">Profile</span></a>
+    <a class="nav-link" href="#self-intro" data-cursor><span>Intro</span><span class="alt" aria-hidden="true">Intro</span></a>
     <a class="nav-link" href="#pathways" data-cursor><span>Work</span><span class="alt" aria-hidden="true">Work</span></a>
     <a class="nav-link" href="#lessons" data-cursor><span>Skills</span><span class="alt" aria-hidden="true">Skills</span></a>
     <a class="nav-link" href="#eternity" data-cursor><span>Contact</span><span class="alt" aria-hidden="true">Contact</span></a>
@@ -32,6 +33,26 @@
     <div class="section-inner profile-grid">
       <div><p class="kicker">Profile</p><h2 class="display" id="profile-heading"><span class="mask-line"><span>From raw footage</span></span> <span class="mask-line"><span>to final cut.</span></span></h2></div>
       <p class="profile-copy" data-rv="up">I’m a video editor in Surat with one year of experience. I edit reels, short videos and promotional content for social media, working with colour, sound and transitions to shape each cut.</p>
+    </div>
+  </section>
+  <section class="sec self-intro" id="self-intro" aria-labelledby="self-intro-heading">
+    <div class="section-inner">
+      <div class="intro-header">
+        <div>
+          <p class="kicker">Self Introduction</p>
+          <h2 class="display" id="self-intro-heading"><span class="mask-line"><span>Meet the editor.</span></span></h2>
+          <p class="intro-section-copy">Personal introduction videos synced automatically whenever a new clip is added.</p>
+        </div>
+        <div class="intro-controls">
+          <span class="intro-count" id="self-intro-count"></span>
+          <button type="button" class="text-button intro-refresh" id="self-intro-refresh" data-cursor>Refresh videos <span aria-hidden="true">↻</span></button>
+        </div>
+      </div>
+      <div class="sr-only" id="self-intro-live" aria-live="polite"></div>
+      <div class="intro-grid" id="self-intro-grid">
+        <div class="intro-skeleton" aria-hidden="true"><div class="intro-skeleton-poster"></div><div class="intro-skeleton-line intro-skeleton-line--sm"></div><div class="intro-skeleton-line"></div></div>
+        <div class="intro-skeleton" aria-hidden="true"><div class="intro-skeleton-poster"></div><div class="intro-skeleton-line intro-skeleton-line--sm"></div><div class="intro-skeleton-line"></div></div>
+      </div>
     </div>
   </section>
   <section class="sec work" id="pathways" data-cam="2" aria-labelledby="work-heading">
